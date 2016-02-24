@@ -1,8 +1,22 @@
-Requirments
-
-|               | Are           | Cool  |
-| ------------- |---------------| ------|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+# Requirments
+## System Users and Their Permissions
+**1) Guests**  
+* Can view products and comments  
+* Cannot see events  
+* Can sign up  
+**2) Members**  
+* Can volunteer
+* Add a review or comment  
+* Rate products he bought  
+* 
+**3) Seller**
+* A seller is a normal member with selling right
+* Access sells page   
+* 
+**4) Admins**  
+* Approve new members   
+* Enter stock  
+**5) Super-users**
+* Give selling permission  
+*
 
