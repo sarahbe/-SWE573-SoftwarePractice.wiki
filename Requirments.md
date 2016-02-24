@@ -20,10 +20,7 @@
 **4) Admins**  
 * Approve new members   
 * Enter stock  
-
-**5) Super-users**
-* Give selling permission  
-* 
+* Give selling permission
 
 ## Pages 
 **1) Home Page**
@@ -48,7 +45,6 @@
  7. Comments  
  8. Stock  
  9. Selling units 
- 10. Whic
 
 **5) Shopping**
 * Only members who have selling permission can view and access this page.  
@@ -63,5 +59,4 @@
 
 **8) Producers**
 * Producers list
-
 
