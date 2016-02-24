@@ -1,6 +1,7 @@
 # Requirments
 ## System Users and Their Permissions
-**1) Guests**  
+
+**1) Guests**
 * Can view products and comments  
 * Cannot see events  
 * Can sign up  
