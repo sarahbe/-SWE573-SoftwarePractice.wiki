@@ -37,6 +37,18 @@
 **3) Volunteer**
 
 **4) Products**
+* Categories and products.  
+* Each product has the following attributes:  
+ 1. Price   
+ 2. Producer  
+ 3. Images  
+ 4. Category  
+ 5. Description  
+ 6. Rate  
+ 7. Comments  
+ 8. Stock  
+ 9. Selling units 
+ 10. Whic
 
 **5) Shopping**
 * Only members who have selling permission can view and access this page.  
@@ -46,9 +58,10 @@
 **6) Join Us** 
 * How to be a member.   
 * Membership form.  
+
 **7) Events** 
 
 **8) Producers**
-
+* Producers list
 
 
