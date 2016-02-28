@@ -70,3 +70,4 @@ Food cooperative give members a chance to volunteer to help the coop. They will 
 
 ### 4. Prototype: 
   
+![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/Screen.Shot.2016-02-28.at.18.47.09.png)
