@@ -58,7 +58,9 @@ Food cooperative give members a chance to volunteer to help the coop. They will 
 * How to be a member.   
 * Membership form.  
 
-**7) Events** 
+**7) Events**  
+* List of events ordered in least recent. 
+* Each event has description, event photos and comments. 
 
 **8) Producers**
 * Producers list  
