@@ -78,4 +78,4 @@ Food cooperative give members a chance to volunteer to help the coop. They will 
 
 ![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/volunteer.JPG)
 
-https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/joidus.JPG
+![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/joidus.JPG)
