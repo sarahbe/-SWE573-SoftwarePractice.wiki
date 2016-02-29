@@ -70,12 +70,12 @@ Food cooperative give members a chance to volunteer to help the coop. They will 
 
 ### 4. Prototype: 
   
-![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/Screen.Shot.2016-02-28.at.18.47.09.png)
+![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/web5.jpg)
 
-![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/orange.JPG)
+![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/web2.jpg)
 
-![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/aliusta.JPG)
+![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/web1.jpg)
 
-![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/volunteer.JPG)
+![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/web4.jpg)
 
-![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/joidus.JPG)
+![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/web3.jpg)
