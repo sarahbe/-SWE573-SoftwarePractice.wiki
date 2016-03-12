@@ -5,4 +5,4 @@ Until the project is built you can spend some time reading about [Linked Data](h
 
 ### Food Cooperative System:
 * [ Requirements. ](https://github.com/sarahbe/-SWE573-SoftwarePractice/wiki/Requirments)  
-* [ Design Document. ](https://github.com/sarahbe/-SWE573-SoftwarePractice/wiki/Requirments)  
+* [ Design Document. ](https://github.com/sarahbe/-SWE573-SoftwarePractice/wiki/Design-Document)  
