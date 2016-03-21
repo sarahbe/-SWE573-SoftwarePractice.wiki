@@ -31,9 +31,15 @@ Adding a new product or producer is done by admins. The following classes are re
 
 ![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/productclass.png)
 
-![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/Sequence%20Diagram.png)
+### Sale:
+The following classes are related with sales operations:  
 
 ![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/salesdiagram.png)
+
+and the sales operation is done as the following:  
+
+![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/Sequence%20Diagram.png)
+
 
 
 
