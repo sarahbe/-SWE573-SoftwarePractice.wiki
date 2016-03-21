@@ -22,7 +22,14 @@ The structure of the users in the system is described in the following class dia
 
 ![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/UserClass.png)  
 
+A new user to the system should follow these steps to be a member:   
+
 ![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/Activity%20Diagram.png)
+
+### Products And Producers:  
+Adding a new product or producer is done by admins. The following classes are related with the product and producer elements:  
+
+![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/productclass.png)
 
 ![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/Sequence%20Diagram.png)
 
@@ -30,5 +37,3 @@ The structure of the users in the system is described in the following class dia
 
 
 
-
-![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/productclass.png)
