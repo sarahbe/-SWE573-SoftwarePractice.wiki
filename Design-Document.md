@@ -1,21 +1,26 @@
 ## Introduction:  
 This document describes the system's component and the relation between them. In order to achieve a full description of the system UML diagrams is used. 
 
-## Software architect:
-  ### Member
+## Software architect:  
+### Member  
 The member is the main user of the system and he can have different roles as the following: 
 
  
 | Role          | Rights        | 
 | --------------|:-------------:| 
 | Member        | can add review volunteer and apply for any other role | 
-| Administrator | has more authority than member, and can grant a member an administrative role      | 
-| Super User    | are neat      |
-| Seller        | are neat      |
-| Stocker       | are neat      |  
+| Administrator | has more authority than member  | 
+| Super User    | Has full permission, and can grant a member an administrative role     |
+| Seller        | a member with selling right      |
+| Stocker       | a member with stocking right     |  
+
+The following use-case diagram illustrates each role in detail:  
 
 ![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/Usecase.png)
 
+The structure of the users in the system is described in the following class diagram:  
+
+![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/UserClass.png)  
 
 ![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/Activity%20Diagram.png)
 
@@ -24,6 +29,6 @@ The member is the main user of the system and he can have different roles as the
 ![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/salesdiagram.png)
 
 
-![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/UserClass.png)
+
 
 ![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/productclass.png)
