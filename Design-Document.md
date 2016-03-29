@@ -1,7 +1,10 @@
 ## Introduction:  
 This document describes the system's component and the relation between them. In order to achieve a full description of the system UML diagrams is used. 
 
-## Software architect:  
+## Software architecture:  
+![](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/deployment%20diagram.png)
+
+
 ### Member  
 The member is the main user of the system and he can have different roles as the following: 
 
