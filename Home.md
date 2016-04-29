@@ -7,3 +7,4 @@ Until the project is built you can spend some time reading about [Linked Data](h
 * [ Project Plan. ](https://github.com/sarahbe/-SWE573-SoftwarePractice/wiki/Project-Plan) 
 * [ Requirements. ](https://github.com/sarahbe/-SWE573-SoftwarePractice/wiki/Requirments)  
 * [ Design Document. ](https://github.com/sarahbe/-SWE573-SoftwarePractice/wiki/Design-Document)  
+* [Milestones](https://github.com/sarahbe/-SWE573-SoftwarePractice/wiki/Milestones)
