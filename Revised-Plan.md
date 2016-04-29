@@ -1,1 +1,1 @@
-new plan
+## [Revised plan](https://github.com/sarahbe/-SWE573-SoftwarePractice/blob/master/swe573%20(2).pdf)
