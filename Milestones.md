@@ -7,3 +7,10 @@
 4- Producer List Page  
 5- Add new producer   
 6- View each producer  
+**Actual:** all of the previous functionalities are working and can be tested by customer. 
+
+## 10/05/2016
+###According to the plan
+1- Log in session  
+2- Pages are shown according to each user authorities.  
+**Actual:** all of the previous functionalities are working and can be tested by customer. 
